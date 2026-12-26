@@ -10,7 +10,7 @@ While tools such as `git-fame` report authorship totals, they do not produce exp
 
 ## Installation
 
-`pip install trysac-codeowners-gen`
+Not published to PyPI yet. Install it from GitHub: `pip install "git+https://github.com/Trysac/u176-codeowners-gen"`
 
 ## Usage Example
 
